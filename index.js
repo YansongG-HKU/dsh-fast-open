@@ -5,7 +5,7 @@
  */
 
 /** Runtime version export: kept in sync with package.json so the lifecycle engine can detect drift. */
-export const SERVICE_VERSION = '1.1.5'
+export const SERVICE_VERSION = '1.1.6'
 
 export const name = 'dsh-fast-open'
 export function apply() {}

@@ -1,6 +1,6 @@
 {
   "name": "dsh-fast-open",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "private": true,
   "engines": {
     "dsh": ">=0.2.2-rc.5"
@@ -26,7 +26,8 @@
     "test": "node --test \"test/unit/*.test.mjs\"",
     "check": "node --check index.js && node --check client.js && node --check scripts/profile-install.mjs && node --check scripts/measure-desktop.mjs && node --test \"test/unit/*.test.mjs\"",
     "install:profile": "node scripts/profile-install.mjs install",
-    "uninstall:profile": "node scripts/profile-install.mjs uninstall"
+    "uninstall:profile": "node scripts/profile-install.mjs uninstall",
+    "verify:release": "node scripts/verify-release.mjs"
   },
   "dsh": {
     "bundle": {
