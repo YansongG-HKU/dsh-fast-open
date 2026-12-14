@@ -1,5 +1,7 @@
 # dsh-fast-open（会话冷启动加速）
 
+> **兼容性（DSH 0.3.0-rc.2，2026-12-15 实测）**：纯客户端插槽实现，只用 `window.__ModuleLoader__.load` 与一个注入的 `<style>`；Host 侧 `apply()` 为空。在 0.3.0-rc.2 桌面运行时加载正常，本地回归 14/14 通过。
+
 给长会话的时间线行启用 `content-visibility: auto` + `contain-intrinsic-size`：屏幕外的行跳过布局与绘制，压缩首次打开时的渲染成本。纯客户端、纯 CSS，一个 `<style>`，没有 observer、没有逐帧 JS、不触网、不改官方包。
 
 ## 安装（profile 层）

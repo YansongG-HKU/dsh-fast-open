@@ -1,9 +1,9 @@
 {
   "name": "dsh-fast-open",
-  "version": "1.1.6",
+  "version": "1.1.8",
   "private": true,
   "engines": {
-    "dsh": ">=0.2.2-rc.5"
+    "dsh": "^0.3.0-rc.2"
   },
   "type": "module",
   "description": "会话冷启动加速：对长会话时间线行启用 content-visibility 离屏渲染跳过，压缩首次打开时的布局/绘制时间。纯客户端、纯 CSS、可逆。",
