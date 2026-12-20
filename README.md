@@ -56,3 +56,7 @@ node scripts/measure-desktop.mjs --endpoint=http://127.0.0.1:9334 --title=逆向
 
 
 See [2026-11-08 hardening and validation](docs/HARDENING-20261108.md).
+
+## License
+
+MITNC-1.0，见 [LICENSE](LICENSE)。

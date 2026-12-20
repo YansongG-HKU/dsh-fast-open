@@ -7,6 +7,7 @@
   },
   "type": "module",
   "description": "会话冷启动加速：对长会话时间线行启用 content-visibility 离屏渲染跳过，压缩首次打开时的布局/绘制时间。纯客户端、纯 CSS、可逆。",
+  "license": "SEE LICENSE IN LICENSE",
   "main": "index.js",
   "exports": {
     ".": "./index.js",
