@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fast open",
+    "description": "Improves first-open responsiveness for long sessions with a reversible, client-only CSS pass that lets off-screen transcript rows skip layout and paint."
+  }
+}
